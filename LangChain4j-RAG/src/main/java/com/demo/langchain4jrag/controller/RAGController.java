@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.*;
 @RestController
 public class RAGController {
 
-    private RagService service;
+    private final RagService service;
 
     public RAGController(RagService service)
     {
