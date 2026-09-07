@@ -64,6 +64,7 @@ public class RagConfig {
 
     // this is embedding model  --> converts our text into vectors
     // this runs locally on jvm without api key and also 384 dimensional vector
+    @Bean
     public EmbeddingModel embeddingModel(){
         return new BgeSmallEnV15QuantizedEmbeddingModel();
     }
